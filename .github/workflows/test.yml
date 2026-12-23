@@ -1,0 +1,36 @@
+name: 自动测试
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }}，Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+        python: ['3.10', '3.14']
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: 模拟 29 种情况
+        run: python scenarios.py
+      - name: 23 项检查
+        run: python -m unittest -v
+      - name: 重画效果图，应该跟仓库里的一样
+        run: |
+          python demo.py --svg
+          git diff --exit-code -- docs/demo.svg

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" width="760" height="396" role="img" aria-label="模拟对话的长度折线图：到 15 万时提醒，到 25 万时暂停，压缩后恢复">
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}
+.t{font-size:18px;font-weight:600;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.n{font-size:14px;fill:#555}
+.grid{stroke:#e7e7e7}.axis{stroke:#c2c2c2}.limit{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4}
+.line,.drop{fill:none;stroke:#2563eb;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.drop{stroke-dasharray:2 5}
+</style>
+<rect x="1" y="1" width="758" height="394" rx="14" fill="#fff" stroke="#cbd5e1"/>
+<text class="t" x="24" y="34" text-anchor="start">一段模拟的对话，守卫每次检查时怎么判断</text>
+<text class="n" x="24" y="58" text-anchor="start">长度是编的，判断是真的跑脚本得到的；按 VS Code（代码编辑器）的两条线</text>
+<path class="axis" d="M64 352.0H640"/>
+<text class="n" x="56" y="357" text-anchor="end">0</text>
+<path class="grid" d="M64 265.3H640"/>
+<text class="n" x="56" y="270" text-anchor="end">10 万</text>
+<path class="grid" d="M64 178.7H640"/>
+<text class="n" x="56" y="184" text-anchor="end">20 万</text>
+<path class="grid" d="M64 92.0H640"/>
+<text class="n" x="56" y="97" text-anchor="end">30 万</text>
+<path class="limit" d="M64 222.0H640"/>
+<text class="n" x="648" y="227" text-anchor="start">提醒线 15 万</text>
+<path class="limit" d="M64 135.3H640"/>
+<text class="n" x="648" y="140" text-anchor="start">暂停线 25 万</text>
+<path class="line" d="M78.0 313.0L104.1 301.7L130.2 294.8L156.3 281.8L182.4 272.3L208.5 256.7L234.6 244.5L260.7 233.3L286.8 219.4L312.9 206.4L339.0 196.9L365.0 182.1L391.1 169.1L417.2 154.4L443.3 143.1L469.4 130.1"/>
+<path class="line" d="M495.5 310.4L521.6 297.4L547.7 287.0L573.8 272.3L599.9 261.9L626.0 247.1"/>
+<path class="drop" d="M469.4 130.1L495.5 310.4"/>
+<circle cx="286.8" cy="219.4" r="7" fill="#fbb315" stroke="#fff" stroke-width="2"/>
+<circle cx="469.4" cy="130.1" r="7" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="495.5" cy="310.4" r="7" fill="#0aac23" stroke="#fff" stroke-width="2"/>
+<text class="b" x="273" y="207" text-anchor="end">① 提醒：先写交接文档</text>
+<text class="b" x="455" y="118" text-anchor="end">② 暂停，再发消息也不放行</text>
+<text class="b" x="500" y="338" text-anchor="start">③ 压缩后恢复</text>
+<text class="n" x="352" y="378" text-anchor="middle">时间往右走，每个点是一次请求</text>
+<circle cx="78.0" cy="352" r="1.5" fill="#666"/>
+<circle cx="104.1" cy="352" r="1.5" fill="#666"/>
+<circle cx="130.2" cy="352" r="1.5" fill="#666"/>
+<circle cx="156.3" cy="352" r="1.5" fill="#666"/>
+<circle cx="182.4" cy="352" r="1.5" fill="#666"/>
+<circle cx="208.5" cy="352" r="1.5" fill="#666"/>
+<circle cx="234.6" cy="352" r="1.5" fill="#666"/>
+<circle cx="260.7" cy="352" r="1.5" fill="#666"/>
+<circle cx="286.8" cy="352" r="1.5" fill="#666"/>
+<circle cx="312.9" cy="352" r="1.5" fill="#666"/>
+<circle cx="339.0" cy="352" r="1.5" fill="#666"/>
+<circle cx="365.0" cy="352" r="1.5" fill="#666"/>
+<circle cx="391.1" cy="352" r="1.5" fill="#666"/>
+<circle cx="417.2" cy="352" r="1.5" fill="#666"/>
+<circle cx="443.3" cy="352" r="1.5" fill="#666"/>
+<circle cx="469.4" cy="352" r="1.5" fill="#666"/>
+<circle cx="495.5" cy="352" r="1.5" fill="#666"/>
+<circle cx="521.6" cy="352" r="1.5" fill="#666"/>
+<circle cx="547.7" cy="352" r="1.5" fill="#666"/>
+<circle cx="573.8" cy="352" r="1.5" fill="#666"/>
+<circle cx="599.9" cy="352" r="1.5" fill="#666"/>
+<circle cx="626.0" cy="352" r="1.5" fill="#666"/>
+</svg>
